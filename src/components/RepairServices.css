@@ -1,0 +1,87 @@
+.repair-section {
+  padding: 80px 8%;
+  background: #f7f9fc;
+}
+
+.repair-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.repair-heading span {
+  color: #087bff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.repair-heading h2 {
+  font-size: 32px;
+  color: #101828;
+  margin: 12px 0;
+}
+
+.repair-heading p {
+  color: #667085;
+}
+
+.repair-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.repair-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e8edf5;
+  transition: 0.3s;
+}
+
+.repair-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.repair-icon {
+  width: 55px;
+  height: 55px;
+  background: #eaf3ff;
+  color: #087bff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.repair-card h3 {
+  color: #101828;
+  margin-bottom: 12px;
+}
+
+.repair-card p {
+  color: #667085;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.repair-card a {
+  color: #087bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 800px) {
+  .repair-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .repair-grid {
+    grid-template-columns: 1fr;
+  }
+}
